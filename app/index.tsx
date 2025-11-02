@@ -105,7 +105,7 @@ export default function Index() {
                     }
                     return prevTime - 1;
                 });
-            }, 10);
+            }, 1000);
         }
 
         return () => {
